@@ -13,9 +13,8 @@
    be portable .
 
 
-
-              |**QUESTONS**|                                           |**ANSWER**|                                |**Objective/Function/Constraint**|
-              |--------|                                           |------|                                       |-----------------------------|
+|**QUESTONS**|**ANSWER**|**Objective/Function/Constraint**|
+|------------|----------|---------------------------------|
 1) |What should be the cost of the machine ?|Rs. 4,000 and below|Constrain|
 
 2) |What should be the space occupied by the machine ?|Shouldn't be too big and space consuming|Objective|
