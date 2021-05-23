@@ -1,4 +1,4 @@
-** PROBLEM STATEMENT :**
+** PROBLEM STATEMENT ** :
 
 1)  **PROBLEM DEFINATION FOR CONSTRAIN :**
    Design a sorting machine which has a bud get of around 4000,should sort 5 items in 45 sec and should have black color and some photo                      
