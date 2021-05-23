@@ -1,1 +1,9 @@
 Welcome to the Team2-Item-Sorrting-Machine wiki!
+TEAM 2 Engineering Exploration :
+
+|SL.No|Student Name|Student USN|
+|-----|------------|-----------|
+|1|Vinuta A.|
+|2|Vasundhara B.|
+|3|Srushti|
+|4|Soham K|01fe20bcs165|
