@@ -24,11 +24,17 @@
 |5)|Do you want it to be portable?|It should be portable|Objective|     
 |6)|What other features do u expect from the machine?|Less noisy , less power consuming and kids safe|Function|
 |7)|What is the size of the materials that u want to sort?|Medium size items|Objective|
-|8)|Is there any limitations on the materials used to design the machine?|Materials should be user friendly|Objective| 
+|8)|Should the machine be user friendly?|Yes|Objective| 
 |9)|What signal do you need after the work is done ?|It should make a small beep sound of medium Intensity|Function|                                                                               
 |10)|What should be the speed of sorting the machine ?|Should sort 5 items in 45 seconds|Constraint|                           
 |11)|What Design/colour do you want the machine to be in ?|Black and some photo sensetive lighting|Constraint|
 |12)|What should be the Max weight of the Item ?|50 grams should be the max|Constraint|
 
+## Objectives
+1. The device shouldn't be too big and space consuming.
+2. The device should be portable.
+3. It should sort medium sized items.
+4. The device should be user friendly.
 
+## Problem Definition Version 1.1:-
   
