@@ -31,5 +31,6 @@
 3. It should sort medium sized items.
 4. The device should be user friendly.
 
-###  Problem Definition Version 1.1:-Design a portable item sorting machine,that is not too big and space consuming,able to sort medium sized items and user friendly in nature.
+### Problem Definition Version 1.1:-
+Design a portable item sorting machine,that is not too big and space consuming,able to sort medium sized items and user friendly in nature.
   
