@@ -8,11 +8,6 @@
    Design a item sorting machine which should be less noisy,consume less power,should be safe for kids and should make a small beep sound 
    of medium intensity .
 
-3) **PROBLEM DEFINATION FOR OBJECTIVE :**
-   The machine shouldn't be too big or space consuming, it will be sorting items such as vegetables/candies/tablets. This machine should
-   be portable .
-
-
 
 
 |SL.No|**QUESTONS**|**ANSWER**|**Objective/Function/Constraint**|
@@ -36,5 +31,5 @@
 3. It should sort medium sized items.
 4. The device should be user friendly.
 
-## Problem Definition Version 1.1:-
+###  Problem Definition Version 1.1:-Design a portable item sorting machine,that is not too big and space consuming,able to sort medium sized items and user friendly in nature.
   
