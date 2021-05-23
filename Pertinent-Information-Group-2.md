@@ -1,5 +1,5 @@
 |SL.No|Components or Parts Used|Mechanism or Principle Identified|Links|
-|      |ELECTRICAL|MECHANICAL|                                   |     |
+|     |ELECTRICAL|MECHANICAL   |                                 |     |
 |-----|----------|----------|---------------------------------|-----|
 |1|Light Dependent Resistor|Semiconductor device|Photoconductivity Resistivity is a function of the incident electromagnetic radiation.|https://www.elprocus.com/ldr-light-depworking/#:~:text=The%20working%20pri|
 |2|Stepper Driver|Motor driven parts|Interface between the motors and the control circuits|https://www.motioncontroltips.com/faq https://www.orientalmotor.com/stepper|
