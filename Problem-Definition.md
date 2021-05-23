@@ -13,6 +13,8 @@
    be portable .
 
 
+
+
 |SL.No|**QUESTONS**|**ANSWER**|**Objective/Function/Constraint**|
 |-----|------------|----------|---------------------------------|
 |1)|What should be the cost of the machine ?|Rs. 4,000 and below|Constrain|
