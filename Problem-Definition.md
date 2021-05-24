@@ -39,7 +39,7 @@ Design a item sorting machine which should be less noisy,consume less power,shou
 3. Black and some photo sensitive lighting.
 4. 50 grams should be the max of the item.
 
-### Problem Definition Version 1.35:-
+### Problem Definition Version 1.3:-
 Design a sorting machine which has a bud get of around 4000,should sort 5 items in 45 sec and should have black color and some photo                   sensitive lighting .
 
 
