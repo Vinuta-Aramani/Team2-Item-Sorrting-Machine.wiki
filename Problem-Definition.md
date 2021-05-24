@@ -1,13 +1,4 @@
-                                                   ** PROBLEM STATEMENT ** :
-
-1)  **PROBLEM DEFINATION FOR CONSTRAIN :**
-   Design a sorting machine which has a bud get of around 4000,should sort 5 items in 45 sec and should have black color and some photo                      
-   sensitive lighting .
-
-2) **PROBLEM DEFINATION FOR FUNCTION :**
-   Design a item sorting machine which should be less noisy,consume less power,should be safe for kids and should make a small beep sound 
-   of medium intensity .
-
+                                                   ** PROBLEM STATEMENT AND QUESTTIONARE ** 
 
 
 |SL.No|**QUESTONS**|**ANSWER**|**Objective/Function/Constraint**|
@@ -22,7 +13,7 @@
 |8)|Should the machine be user friendly?|Yes|Objective| 
 |9)|What signal do you need after the work is done ?|It should make a small beep sound of medium Intensity|Function|                                                                               
 |10)|What should be the speed of sorting the machine ?|Should sort 5 items in 45 seconds|Constraint|                           
-|11)|What Design/colour do you want the machine to be in ?|Black and some photo sensetive lighting|Constraint|
+|11)|What Design/colour do you want the machine to be in ?|Black and some photo sensitive lighting|Constraint|
 |12)|What should be the Max weight of the Item ?|50 grams should be the max|Constraint|
 
 ## Objectives
@@ -32,5 +23,24 @@
 4. The device should be user friendly.
 
 ### Problem Definition Version 1.1:-
-Design a portable item sorting machine,that is not too big and space consuming,able to sort medium sized items and user friendly in nature.
+Design a portable item sorting machine, that is not too big and space consuming, able to sort medium sized items and user friendly in nature.
+
+## Function 
+1. Sort on the basis of the shape.
+2. It should make a small beep sound of medium Intensity.
+3. Less noisy , less power consuming and kids safe
+
+### Problem Definition Version 1.2:-
+Design a item sorting machine which should be less noisy,consume less power,should be safe for kids and should make a small beep sound of medium intensity .
+
+## Constrains
+1. Rs. 4,000 and below.
+2. Should sort 5 items in 45 seconds.
+3. Black and some photo sensitive lighting.
+4. 50 grams should be the max of the item.
+
+### Problem Definition Version 1.35:-
+Design a sorting machine which has a bud get of around 4000,should sort 5 items in 45 sec and should have black color and some photo                   sensitive lighting .
+
+
   
