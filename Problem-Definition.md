@@ -1,4 +1,4 @@
-                                                   ** PROBLEM STATEMENT AND QUESTTIONARE ** 
+                                          ** PROBLEM STATEMENT AND QUESTTIONARE ** 
 
 
 |SL.No|**QUESTONS**|**ANSWER**|**Objective/Function/Constraint**|
