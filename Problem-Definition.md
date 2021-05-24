@@ -31,7 +31,8 @@ Design a portable item sorting machine, that is not too big and space consuming,
 3. Less noisy , less power consuming and kids safe
 
 ### Problem Definition Version 1.2:-
-Design a item sorting machine which should be less noisy,consume less power,should be safe for kids and should make a small beep sound of medium intensity .
+Design a portable item sorting machine, that is not too big and space consuming, able to sort medium sized items and user friendly in nature.
+The machine should be less noisy,consume less power,should be safe for kids and should make a small beep sound of medium intensity .
 
 ## Constraints
 1. Rs. 4,000 and below.
@@ -40,7 +41,9 @@ Design a item sorting machine which should be less noisy,consume less power,shou
 4. 50 grams should be the max of the item.
 
 ### Problem Definition Version 1.3:-
-Design a sorting machine which has a bud get of around 4000,should sort 5 items in 45 sec and should have black color and some photo                   sensitive lighting .
+Design a portable item sorting machine, that is not too big and space consuming, able to sort medium sized items and user friendly in nature.The machine should be less noisy,consume less power,should be safe for kids and should make a small beep sound of medium intensity.The machine should have a budget of around 4000,should sort 5 items in 45 sec and should have black color and some photosensitive lighting.
+
+ 
 
 
   
